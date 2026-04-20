@@ -1,0 +1,108 @@
+.center-bloc {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding-top: 30%;
+  font-family: Georgia, "Times New Roman", Times, serif;
+
+  .icon-top {
+    //aggrandir l'icone
+    ion-icon {
+      color: rgb(0, 187, 255);
+      display: flex;
+    }
+  }
+  .text-bottom {
+    h1 {
+      font-family: Georgia, "Times New Roman", Times, serif;
+      font-weight: 600;
+    }
+  }
+  .forgot_password {
+    margin-top: 20px;
+    text-transform: capitalize;
+    font-weight: 500;
+  }
+
+  .txt_compte {
+    h2 {
+      font-family: Georgia, "Times New Roman", Times, serif;
+      font-weight: 800;
+      font-size: 15px;
+    }
+  }
+  .password_forgot_txt {
+    display: flex;
+    position: relative;
+    justify-content: flex-end;
+    margin-top: 20px;
+    font-weight: 500;
+    text-transform: capitalize;  
+        
+      a {
+        text-decoration: none;
+        color: rgb(0, 187, 255);
+        font-size: 15px;
+        text-align: right;
+        font-weight: 700;
+        font-family: Georgia, "Times New Roman", Times, serif;
+      }
+    
+  }
+
+  //customisation de la ligne de separation et le texte ou
+  .ligne_separation {
+    display: flex;
+    align-items: center;
+    margin-top: 20px;
+    width: 100%;
+    text-align: center;
+
+    hr {
+      flex: 1;
+      height: 1px;
+      background-color: rgb(0, 187, 255);
+    }
+
+    p {
+      margin: 0 10px;
+      font-weight: 500;
+      text-transform: capitalize;
+    }
+  }
+  //customisation des deux icones de connexion google et github centre et espace
+    .connexion_social {
+        display: flex;
+        justify-content: center;
+        margin-top: 20px;
+    
+        ion-icon {
+        color: rgb(0, 187, 255);
+        font-size: 80px;
+        margin: 0 15px;
+        }
+    }
+
+  //customisation du bouton d'inscription
+  .inscription_bouton {
+    text-align: center;
+    margin-top: 20px;
+    background-color: rgb(0, 187, 255);
+    color: white;
+    border-radius: 20px;
+    padding: 7px 5px;
+    font-weight: 500;
+    text-transform: capitalize;
+    p {
+      a {
+        text-decoration: none;
+        color: white;
+        font-size: 22px;
+        text-align: center;
+        font-weight: 700;
+        font-family: Georgia, "Times New Roman", Times, serif;
+      }
+    }
+  }
+}

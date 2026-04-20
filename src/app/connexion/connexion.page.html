@@ -1,0 +1,48 @@
+<ion-content [fullscreen]="true">
+  <div class="center-bloc">
+    <!--bloc icone-->
+    <div class="icon-top">
+      <ion-icon name="logo-apple-ar" size="large"></ion-icon>
+    </div>
+    <!--bloc texte-->
+    <div class="text-bottom">
+      <h1>AUTHENTIFICATION</h1>
+    </div>
+    <!--bloc formulaire-->
+    <form [formGroup]="formulaire" (ngSubmit)="Soumettre()">
+      <ion-input label="Votre adresse email" label-placement="floating" fill="solid" placeholder="exemple@gmail.com" formControlName="email"></ion-input><br>
+      <ion-input label="Votre mot de passe" label-placement="floating" fill="solid" type="password" formControlName="password">
+        <ion-input-password-toggle slot="end"></ion-input-password-toggle>
+      </ion-input><br>
+       <ion-button type="submit" expand="block" fill="clear" shape="round">
+        Se connecter
+       </ion-button>
+      <!--mot de passe oublie-->
+      <div class="password_forgot_txt">
+        
+          <a href="forgot-password">Mot de passe oublié?</a>
+        
+      </div>
+      <!--creer un compte-->
+      <div class="txt_compte">
+        <h2>N'avez vous pas de compte?</h2>
+      </div>
+      <!--bouton connexion-->
+      <div class="inscription_bouton">
+        <p><a href="create-account">Créer un compte</a></p>
+      </div>
+      <!--Ligne de separation et texte Ou-->
+      <div class="ligne_separation">
+        <hr>
+        <p>Ou</p>
+        <hr>
+      </div>
+      <!--icone de connexion avec google ou github-->
+      <div class="connexion_social">
+        <ion-icon name="logo-google" size="large"></ion-icon>
+        <ion-icon name="logo-github" size="large"></ion-icon>
+      </div>
+
+    </form>
+  </div>
+</ion-content>
